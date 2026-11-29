@@ -15,13 +15,13 @@
   - title: B.Sc. in Data Science and Artificial Intelligence
     institution: School of Information and Communication Technology, Hanoi University of Science and Technology
     location: Hanoi, Vietnam
-    year: 2023 - Present
+    year: 2023 – 2027 (expected)
     description:
-    - 'CPA: 3.80/4.00 · Major GPA: 3.87/4.00 · English (IELTS 7.5)'
+    - 'Cumulative GPA: 3.80/4.00 · Major GPA: 3.87/4.00 · English (IELTS 7.5)'
 - title: Research Interests
   type: list
   contents:
-  - Efficient AI · Knowledge Distillation for Large Language Models and Vision-Language Models · GUI Agents
+  - Efficient AI · Representation Learning · Knowledge Distillation for Large Language Models and Vision-Language Models · GUI Agents
 - title: Experience
   type: time_table
   contents:
@@ -36,18 +36,24 @@
   - title: Research Member
     institution: DreamAI Lab
     year: 2024 – Present
-    maindescription: Research on efficient AI, foundation models, and knowledge distillation.
     description:
     - 'Advisors: <a href="https://scholar.google.com/citations?user=tZ78MoQAAAAJ">Dr. Ngo Van Linh</a> and <a href="https://scholar.google.com/citations?user=gysdMxwAAAAJ">Prof.
       Trung Le</a>'
   - title: Research Member
     institution: Foundation Model Lab
     year: 2024 – Present
-    maindescription: Efficient AI, including knowledge distillation for vision-language models and large language
-      models.
+    maindescription: School of Information and Communication Technology (SoICT), HUST
     description:
     - 'Advisor: <a href="https://scholar.google.com/citations?user=tZ78MoQAAAAJ">Dr. Ngo Van Linh</a>'
     - 'Co-advisor: <a href="https://thienhuunguyen.github.io/">Assoc. Prof. Thien Huu Nguyen</a>'
+- title: Selected Research Contributions
+  type: list
+  contents:
+  - 'Joint research contributions across collaborations with DreamAI Lab and Foundation Model Lab:'
+  - '<strong>MTA:</strong> Led the project from hypothesis to method and ablations, studying word- and phrase-level supervision across model depth.'
+  - '<strong>TALAS and SRA:</strong> Developed student self-distillation and incorporated sharpness-aware training in TALAS; designed attention-weighted span representations in SRA.'
+  - '<strong>Sentence embedding distillation:</strong> Lead a co-first-authored ICLR 2027 submission; co-developed the method and theory and designed controlled experiments. A 22M-parameter MiniLM student gained 2.64 absolute points over the strongest evaluated baseline, averaged across nine datasets.'
+  - '<strong>VLM distillation survey:</strong> Co-developed the taxonomy and wrote sections connecting language-model and vision-language-model distillation and analyzing open challenges.'
 - title: Publications
   type: list
   contents:
@@ -79,7 +85,7 @@
   - title: Scholarship for Academic Excellence
     institution: Hanoi University of Science and Technology
     year: 2024 – 2026
-    maindescription: Awarded to the top 5 students for academic excellence; valued at 1.5 × tuition.
+    maindescription: "Awarded to the top 5 students in the Data Science and Artificial Intelligence program for academic excellence; valued at 1.5 × one semester's tuition fee."
     description:
     - Fall 2024–2025 · Fall 2025–2026 · Spring 2025–2026
   - title: Outstanding Student Award
