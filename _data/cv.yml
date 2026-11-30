@@ -67,6 +67,9 @@
     Ngo Van, Nguyen Thi Ngoc Diep, Thien Huu Nguyen, and Trung Le. <a href="https://aclanthology.org/2026.acl-long.1509/">TALAS:
     Teacher-Anchored Layer Alignment with Adaptive Sharpness-Aware Minimization for Embedding Distillation</a>.
     <em>ACL 2026, Main Conference</em>.'
+  - 'Quoc Phong Dao<sup>*</sup>, Quoc Nhat Minh Nguyen<sup>*</sup>, <strong>Khanh Chi Pham</strong><sup>*</sup>, Thuan Do Phan,
+    and Linh Ngo Van. TALAS-M: Teacher-Anchored Layer Alignment with Muon Optimization for Embedding Distillation.
+    <em>Data Mining and Knowledge Discovery</em>. Accepted for publication, November 23, 2026.'
   - 'Duc Trung Vu<sup>*</sup>, <strong>Pham Khanh Chi</strong><sup>*</sup>, Dat Phi Van, Linh Ngo Van, Dinh Viet
     Sang, and Trung Le. <a href="https://aclanthology.org/2026.findings-eacl.181/">DWA-KD: Dual-Space Weighting
     and Time-Warped Alignment for Cross-Tokenizer Knowledge Distillation</a>. <em>Findings of EACL 2026</em>.'

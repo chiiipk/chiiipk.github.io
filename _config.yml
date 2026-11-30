@@ -278,8 +278,8 @@ display_categories: [] # these categories will be displayed on the front page of
 # -----------------------------------------------------------------------------
 
 scholar:
-  last_name: [Chi]
-  first_name: [Pham Khanh, Phạm Khánh, P. K.]
+  last_name: [Chi, Pham]
+  first_name: [Pham Khanh, Phạm Khánh, P. K., Khanh Chi]
 
   style: apa
   locale: en
