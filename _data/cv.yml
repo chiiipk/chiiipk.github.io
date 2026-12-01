@@ -57,6 +57,9 @@
 - title: Publications
   type: list
   contents:
+  - 'Hoang Tran Vuong<sup>*</sup>, <strong>Pham Khanh Chi</strong><sup>*</sup>, Linh Ngo Van, Ngoc-Thanh Dinh,
+    and Thien Huu Nguyen. IMPACT: Importance-Aware Prefix Alignment for Cross-Tokenizer Knowledge Distillation.
+    <em>AAAI 2027, Main Technical Track</em>. Accepted.'
   - '<strong>Pham Khanh Chi</strong><sup>*</sup>, Quoc Phong Dao<sup>*</sup>, Thuat Nguyen, Linh Ngo Van, Trung
     Le, and Thanh Hong Nguyen. <a href="https://aclanthology.org/2026.acl-long.1507/">MTA: Multi-Granular Trajectory
     Alignment for Large Language Model Distillation</a>. <em>ACL 2026, Main Conference</em>.'
