@@ -10,7 +10,8 @@
     {% unless entry.preview contains '://' %}
       {% assign preview_path = entry.preview | prepend: '/assets/img/publication_preview/' | relative_url %}
     {% endunless %}
-    <a class="publication-preview" href="{{ entry.paper | escape }}" aria-label="Read {{ entry.title | strip_html | escape }}">
+    {% assign preview_target = entry.paper | default: preview_path %}
+    <a class="publication-preview" href="{{ preview_target | escape }}" aria-label="{% if entry.paper %}Read{% else %}View figure for{% endif %} {{ entry.title | strip_html | escape }}">
       <img
         src="{{ preview_path | escape }}"
         alt="{{ entry.preview_alt | default: entry.title | strip_html | escape }}"
