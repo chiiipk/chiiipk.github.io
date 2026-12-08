@@ -88,12 +88,16 @@
 - title: Honors & Awards
   type: time_table
   contents:
-  - title: Scholarship for Academic Excellence
+  - title: Scholarship for Academic Excellence (Type A)
     institution: Hanoi University of Science and Technology
-    year: 2024 – 2026
+    year: 2025 – 2026
     maindescription: "Awarded to the top 5 students in the major; valued at 1.5 × one semester's tuition fee."
     description:
-    - Fall 2024–2025 · Fall 2025–2026 · Spring 2025–2026
+    - Spring 2024–2025 · Spring 2025–2026 · Fall 2026–2027
+  - title: Vietcombank Scholarship
+    institution: School of Information and Communication Technology, Hanoi University of Science and Technology
+    year: 2026
+    maindescription: Selected as one of 20 top-performing students at SoICT, HUST, to receive a VND 10 million scholarship.
   - title: Outstanding Student Award
     institution: Hanoi University of Science and Technology
     year: 2024–2025, 2025–2026
