@@ -8,7 +8,7 @@
   - name: Email
     value: <a href="mailto:phamkhanhchi0406@gmail.com">phamkhanhchi0406@gmail.com</a>
   - name: Profiles
-    value: <a href="https://scholar.google.com/citations?user=RriETykAAAAJ">Google Scholar</a> · <a href="https://github.com/chiiipk">GitHub</a>
+    value: <a href="https://chiiipk.github.io/">https://chiiipk.github.io/</a> · <a href="https://scholar.google.com/citations?user=RriETykAAAAJ">https://scholar.google.com/citations?user=RriETykAAAAJ</a> · <a href="https://github.com/chiiipk">https://github.com/chiiipk</a>
 - title: Education
   type: time_table
   contents:
@@ -30,22 +30,20 @@
     year: 2026 – Present
     maindescription: Research on agentic AI for mobile devices and multimodal AI.
     description:
-    - 'Principal advisor: <a href="https://scholar.google.com/citations?user=HVl7vyEAAAAJ&amp;hl=vi">Dr. Dat Quoc
-      Nguyen</a>'
-    - 'Co-advisor: <a href="https://scholar.google.com.vn/citations?user=AzzJssIAAAAJ&amp;hl=vi">Dr. Quan Pham</a>'
+    - 'Principal advisor: Dr. Dat Quoc Nguyen (<a href="https://scholar.google.com/citations?user=HVl7vyEAAAAJ">https://scholar.google.com/citations?user=HVl7vyEAAAAJ</a>)'
+    - 'Co-advisor: Dr. Quan Pham (<a href="https://scholar.google.com.vn/citations?user=AzzJssIAAAAJ">https://scholar.google.com.vn/citations?user=AzzJssIAAAAJ</a>)'
   - title: Research Member
     institution: DreamAI Lab
     year: 2024 – Present
     description:
-    - 'Advisors: <a href="https://scholar.google.com/citations?user=tZ78MoQAAAAJ">Dr. Ngo Van Linh</a> and <a href="https://scholar.google.com/citations?user=gysdMxwAAAAJ">Prof.
-      Trung Le</a>'
+    - 'Advisors: Dr. Ngo Van Linh (<a href="https://scholar.google.com/citations?user=tZ78MoQAAAAJ">https://scholar.google.com/citations?user=tZ78MoQAAAAJ</a>) and Prof. Trung Le (<a href="https://scholar.google.com/citations?user=gysdMxwAAAAJ">https://scholar.google.com/citations?user=gysdMxwAAAAJ</a>)'
   - title: Research Member
     institution: Foundation Model Lab
     year: 2024 – Present
     maindescription: School of Information and Communication Technology (SoICT), HUST
     description:
-    - 'Advisor: <a href="https://scholar.google.com/citations?user=tZ78MoQAAAAJ">Dr. Ngo Van Linh</a>'
-    - 'Co-advisor: <a href="https://thienhuunguyen.github.io/">Assoc. Prof. Thien Huu Nguyen</a>'
+    - 'Advisor: Dr. Ngo Van Linh (<a href="https://scholar.google.com/citations?user=tZ78MoQAAAAJ">https://scholar.google.com/citations?user=tZ78MoQAAAAJ</a>)'
+    - 'Co-advisor: Assoc. Prof. Thien Huu Nguyen (<a href="https://thienhuunguyen.github.io/">https://thienhuunguyen.github.io/</a>)'
 - title: Selected Research Contributions
   type: list
   contents:
@@ -61,29 +59,29 @@
     and Thien Huu Nguyen. IMPACT: Importance-Aware Prefix Alignment for Cross-Tokenizer Knowledge Distillation.
     <em>AAAI 2027, Main Technical Track</em>. Accepted.'
   - '<strong>Pham Khanh Chi</strong><sup>*</sup>, Quoc Phong Dao<sup>*</sup>, Thuat Nguyen, Linh Ngo Van, Trung
-    Le, and Thanh Hong Nguyen. <a href="https://aclanthology.org/2026.acl-long.1507/">MTA: Multi-Granular Trajectory
-    Alignment for Large Language Model Distillation</a>. <em>ACL 2026, Main Conference</em>.'
+    Le, and Thanh Hong Nguyen. MTA: Multi-Granular Trajectory
+    Alignment for Large Language Model Distillation. <em>ACL 2026, Main Conference</em>. <br><a href="https://aclanthology.org/2026.acl-long.1507/">https://aclanthology.org/2026.acl-long.1507/</a>'
   - 'Quoc Phong Dao<sup>*</sup>, Hoang Son Nguyen<sup>*</sup>, <strong>Pham Khanh Chi</strong><sup>*</sup>, Tung
-    Nguyen, Linh Ngo Van, Nguyen Thi Ngoc Diep, and Trung Le. <a href="https://aclanthology.org/2026.acl-long.1522/">SRA:
-    Span Representation Alignment for Large Language Model Distillation</a>. <em>ACL 2026, Main Conference</em>.'
+    Nguyen, Linh Ngo Van, Nguyen Thi Ngoc Diep, and Trung Le. SRA:
+    Span Representation Alignment for Large Language Model Distillation. <em>ACL 2026, Main Conference</em>. <br><a href="https://aclanthology.org/2026.acl-long.1522/">https://aclanthology.org/2026.acl-long.1522/</a>'
   - 'Quoc Phong Dao<sup>*</sup>, Hoang Son Nguyen<sup>*</sup>, <strong>Pham Khanh Chi</strong><sup>*</sup>, Linh
-    Ngo Van, Nguyen Thi Ngoc Diep, Thien Huu Nguyen, and Trung Le. <a href="https://aclanthology.org/2026.acl-long.1509/">TALAS:
-    Teacher-Anchored Layer Alignment with Adaptive Sharpness-Aware Minimization for Embedding Distillation</a>.
-    <em>ACL 2026, Main Conference</em>.'
+    Ngo Van, Nguyen Thi Ngoc Diep, Thien Huu Nguyen, and Trung Le. TALAS:
+    Teacher-Anchored Layer Alignment with Adaptive Sharpness-Aware Minimization for Embedding Distillation.
+    <em>ACL 2026, Main Conference</em>. <br><a href="https://aclanthology.org/2026.acl-long.1509/">https://aclanthology.org/2026.acl-long.1509/</a>'
   - 'Quoc Phong Dao<sup>*</sup>, Quoc Nhat Minh Nguyen<sup>*</sup>, <strong>Khanh Chi Pham</strong><sup>*</sup>, Thuan Do Phan,
     and Linh Ngo Van. TALAS-M: Teacher-Anchored Layer Alignment with Muon Optimization for Embedding Distillation.
     <em>Data Mining and Knowledge Discovery</em>. Accepted for publication, November 23, 2026.'
   - 'Duc Trung Vu<sup>*</sup>, <strong>Pham Khanh Chi</strong><sup>*</sup>, Dat Phi Van, Linh Ngo Van, Dinh Viet
-    Sang, and Trung Le. <a href="https://aclanthology.org/2026.findings-eacl.181/">DWA-KD: Dual-Space Weighting
-    and Time-Warped Alignment for Cross-Tokenizer Knowledge Distillation</a>. <em>Findings of EACL 2026</em>.'
+    Sang, and Trung Le. DWA-KD: Dual-Space Weighting
+    and Time-Warped Alignment for Cross-Tokenizer Knowledge Distillation. <em>Findings of EACL 2026</em>. <br><a href="https://aclanthology.org/2026.findings-eacl.181/">https://aclanthology.org/2026.findings-eacl.181/</a>'
   - Hoang Tran Vuong<sup>*</sup>, Dat Dao<sup>*</sup>, <strong>Pham Khanh Chi</strong><sup>*</sup>, Minh-Phuc Truong<sup>*</sup>,
-    Quyen Tran, Linh Ngo Van, Thien Huu Nguyen, Thanh-Toan Do, and Trung Le. <a href="https://cdn.jsdelivr.net/gh/HoangTran223/Awesome-Knowledge-Distillation-of-VLMs@main/paper/EMNLP2026_A_Survey_on_Knowledge_Distillation_of_VLMs.pdf">A
-    Survey on Knowledge Distillation of Vision-Language Models</a>. <em>Findings of EMNLP 2026</em>.
-  - <strong>Pham Khanh Chi</strong><sup>*</sup>, Tue Le<sup>*</sup>, Anh-Cuong Le, and Linh Ngo Van. <a href="https://doi.org/10.1016/j.neucom.2026.133432">A
-    Multi-Objective Surrogate Framework for Training Neural Topic Models</a>. <em>Neurocomputing, 2026</em>.
+    Quyen Tran, Linh Ngo Van, Thien Huu Nguyen, Thanh-Toan Do, and Trung Le. A
+    Survey on Knowledge Distillation of Vision-Language Models. <em>Findings of EMNLP 2026</em>. <br><a href="https://aclanthology.org/2026.findings-emnlp.180/">https://aclanthology.org/2026.findings-emnlp.180/</a>
+  - <strong>Pham Khanh Chi</strong><sup>*</sup>, Tue Le<sup>*</sup>, Anh-Cuong Le, and Linh Ngo Van. A
+    Multi-Objective Surrogate Framework for Training Neural Topic Models. <em>Neurocomputing, 2026</em>. <br><a href="https://doi.org/10.1016/j.neucom.2026.133432">https://doi.org/10.1016/j.neucom.2026.133432</a>
   - <strong>Pham Khanh Chi</strong><sup>*</sup>, Hoang Tran Vuong<sup>*</sup>, Dinh Viet Sang, and Linh Ngo Van.
-    <a href="https://doi.org/10.1016/j.neucom.2025.132530">A Framework for Neural Topic Modeling Using Hierarchical
-    Clustering and Contrastive Learning with Optimal Transport</a>. <em>Neurocomputing, 2025</em>.
+    A Framework for Neural Topic Modeling Using Hierarchical
+    Clustering and Contrastive Learning with Optimal Transport. <em>Neurocomputing, 2025</em>. <br><a href="https://doi.org/10.1016/j.neucom.2025.132530">https://doi.org/10.1016/j.neucom.2025.132530</a>
   - <sup>*</sup> Equal contribution.
 - title: Honors & Awards
   type: time_table

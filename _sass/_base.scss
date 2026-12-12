@@ -509,6 +509,10 @@ footer.sticky-bottom {
 .cv {
   margin-bottom: 40px;
 
+  a[href^="http"] {
+    overflow-wrap: anywhere;
+  }
+
   .card {
     background-color: var(--global-card-bg-color);
     border: 1px solid var(--global-divider-color);
