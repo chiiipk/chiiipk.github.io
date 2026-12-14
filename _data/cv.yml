@@ -52,6 +52,19 @@
   - '<strong>TALAS and SRA:</strong> Developed student self-distillation and incorporated sharpness-aware training in TALAS; designed attention-weighted span representations in SRA.'
   - '<strong>Sentence embedding distillation:</strong> Lead a co-first-authored ICLR 2027 submission; co-developed the method and theory and designed controlled experiments. A 22M-parameter MiniLM student gained 2.64 absolute points over the strongest evaluated baseline, averaged across nine datasets.'
   - '<strong>VLM distillation survey:</strong> Co-developed the taxonomy and wrote sections connecting language-model and vision-language-model distillation and analyzing open challenges.'
+- title: Mentoring & Leadership
+  type: time_table
+  contents:
+  - title: Research Mentoring
+    institution: DreamAI Lab, HUST
+    description:
+    - Mentored three junior researchers.
+    - Initiated and organized cross-disciplinary research discussions.
+  - title: Co-founder
+    institution: Thi.nk
+    description:
+    - Wrote articles and shaped editorial direction on gender, mental health, and social issues.
+    - Organized events and fundraising activities, helping fund a book collection for children receiving psychological care at Vietnam National Children's Hospital.
 - title: Publications
   type: list
   contents:
