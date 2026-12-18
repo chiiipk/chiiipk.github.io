@@ -50,7 +50,7 @@
   - 'Joint research contributions across collaborations with DreamAI Lab and Foundation Model Lab:'
   - '<strong>MTA:</strong> Led the project from hypothesis to method and ablations, studying word- and phrase-level supervision across model depth.'
   - '<strong>TALAS and SRA:</strong> Developed student self-distillation and incorporated sharpness-aware training in TALAS; designed attention-weighted span representations in SRA.'
-  - '<strong>Sentence embedding distillation:</strong> Lead a co-first-authored ICLR 2027 submission; co-developed the method and theory and designed controlled experiments. A 22M-parameter MiniLM student gained 2.64 absolute points over the strongest evaluated baseline, averaged across nine datasets.'
+  - '<strong>Sentence embedding distillation:</strong> Led a paper accepted at ICLR 2027; co-developed the method and theory and designed controlled experiments. A 22M-parameter MiniLM student gained 2.64 absolute points over the strongest evaluated baseline, averaged across nine datasets.'
   - '<strong>VLM distillation survey:</strong> Co-developed the taxonomy and wrote sections connecting language-model and vision-language-model distillation and analyzing open challenges.'
 - title: Mentoring & Leadership
   type: time_table
@@ -68,6 +68,9 @@
 - title: Publications
   type: list
   contents:
+  - '<strong>Pham Khanh Chi</strong>, Dung Nguyen Quang, An Nguyen Phu, Linh Ngo Van, Ngoc-Thanh Dinh,
+    Thien Huu Nguyen, and Trung Le. Neighbor Co-Occurrence Alone Should Not Define Supervision in Embedding Distillation.
+    <em>ICLR 2027</em>. Accepted. <br><a href="https://openreview.net/forum?id=pM6Z8yK7du">https://openreview.net/forum?id=pM6Z8yK7du</a>'
   - 'Hoang Tran Vuong<sup>*</sup>, <strong>Pham Khanh Chi</strong><sup>*</sup>, Linh Ngo Van, Ngoc-Thanh Dinh,
     and Thien Huu Nguyen. IMPACT: Importance-Aware Prefix Alignment for Cross-Tokenizer Knowledge Distillation.
     <em>AAAI 2027, Main Technical Track</em>. Accepted.'
