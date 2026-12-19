@@ -333,6 +333,7 @@ filtered_bibtex_keywords:
     preprint,
     preview,
     preview_alt,
+    preview_link,
     selected,
     slides,
     supp,
